@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Support — TideWhale for macOS</title>
+  <meta name="description" content="Setup guide, troubleshooting, and support contact for TideWhale for macOS on Apple Silicon.">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="support">
+  <a class="skip-link" href="#main-content" data-i18n="common.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.svg" alt="TideWhale app icon" width="32" height="32">
+        <span>TideWhale</span>
+      </a>
+      <div class="nav-group">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" data-i18n="nav.home">Overview</a></li>
+            <li><a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a></li>
+            <li><a href="support.html" aria-current="page" data-i18n="nav.support">Support</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="ja" aria-pressed="false">日本語</button>
+          <button class="lang-btn" type="button" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <article class="article">
+      <h1 data-i18n="support.title">Support &amp; Troubleshooting</h1>
+      <p class="meta" data-i18n="support.meta">
+        TideWhale for macOS · Apple Silicon (macOS 14.0 Sonoma or later)
+      </p>
+
+      <div class="callout">
+        <span data-i18n="support.contactText">Need help with a bug, feature question, or macOS permission issue? Open a ticket on our public support tracker:</span>
+        <a href="https://github.com/fieldnote-ops/tidewhale/issues" rel="noopener noreferrer">github.com/fieldnote-ops/tidewhale/issues</a>
+      </div>
+
+      <h2 data-i18n="support.q1Title">1. Microphone or Camera Permission Denied</h2>
+      <p data-i18n="support.q1Body">
+        If you declined microphone or camera access on first launch, open <strong>Settings → Permissions</strong> inside TideWhale and click the shortcut button to jump directly to <strong>macOS System Settings → Privacy &amp; Security → Microphone / Camera</strong>, then toggle TideWhale on and relaunch if prompted.
+      </p>
+
+      <h2 data-i18n="support.q2Title">2. First-Time Offline Speech Model Download</h2>
+      <p data-i18n="support.q2Body">
+        TideWhale bundles the speech recognition runtime inside the app, and downloads the selected open-source speech model weights (~100–350 MB) on demand so all future transcription runs completely offline. Downloaded models are stored inside the app's local data folder and automatically excluded from Time Machine backups.
+      </p>
+
+      <h2 data-i18n="support.q3Title">3. Using Local Ollama vs. External AI Providers</h2>
+      <p data-i18n="support.q3Body">
+        Speech coaching and voice note capture work fully offline without any AI provider. For local AI summaries, run Ollama on your Mac (default <code>http://127.0.0.1:11434</code>) and choose <strong>Ollama (Local)</strong> in Settings. If you enter an external OpenAI-compatible URL and your own API key, TideWhale will ask for your explicit consent before sending any text transcript to that host.
+      </p>
+
+      <h2 data-i18n="support.q4Title">4. Exporting Diagnostics for Bug Reports</h2>
+      <p data-i18n="support.q4Body">
+        Open <strong>Settings → Diagnostics</strong> and click <strong>Export Sanitized Diagnostics</strong>. TideWhale writes a clean diagnostic summary (redacting API keys, tokens, and home paths) and reveals it in Finder so you can review and attach it to a GitHub issue.
+      </p>
+
+      <h2 data-i18n="support.q5Title">5. Do I Need Companion Hardware?</h2>
+      <p data-i18n="support.q5Body">
+        No. TideWhale is built to work standalone with your Mac's built-in microphone and camera. If you own an optional TideWhale companion desk device and plug it in via USB, the Hardware tab appears automatically.
+      </p>
+
+      <div class="cta-row" style="margin-top: 1.75rem;">
+        <a class="btn btn-primary" href="https://github.com/fieldnote-ops/tidewhale/issues/new" rel="noopener noreferrer" data-i18n="support.ctaNewIssue">Open a Support Issue</a>
+        <a class="btn btn-secondary" href="privacy.html" data-i18n="home.ctaPrivacy">Read Privacy Policy</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 TideWhale · fieldnote-ops</span>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="nav.home">Overview</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+        <a href="https://github.com/fieldnote-ops/tidewhale/issues" rel="noopener noreferrer">GitHub Issues</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>
