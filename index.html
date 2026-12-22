@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>TideWhale for macOS — Private On-Device Speech Coach &amp; Voice Vault</title>
+  <meta name="description" content="TideWhale is a privacy-first native macOS speech coach, offline voice transcription vault, and optional companion hardware studio for Apple Silicon.">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content" data-i18n="common.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.svg" alt="TideWhale app icon" width="32" height="32">
+        <span>TideWhale</span>
+      </a>
+      <div class="nav-group">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" aria-current="page" data-i18n="nav.home">Overview</a></li>
+            <li><a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a></li>
+            <li><a href="support.html" data-i18n="nav.support">Support</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="ja" aria-pressed="false">日本語</button>
+          <button class="lang-btn" type="button" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero">
+      <img class="hero-icon" src="assets/icon.svg" alt="TideWhale macOS App Icon" width="96" height="96">
+      <div>
+        <span class="eyebrow" data-i18n="home.eyebrow">Native macOS App · Apple Silicon</span>
+        <h1 data-i18n="home.title">Private On-Device Speech Coach &amp; Voice Vault</h1>
+        <p class="lead" data-i18n="home.lead">
+          Practice presentations, capture spoken ideas, and organize voice notes completely offline on your Mac. Works standalone with your Mac microphone and camera—no account required, no subscriptions, and zero telemetry.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="support.html" data-i18n="home.ctaSupport">Get Help &amp; Setup Guide</a>
+          <a class="btn btn-secondary" href="privacy.html" data-i18n="home.ctaPrivacy">Read Privacy Policy</a>
+          <a class="btn btn-secondary" href="https://github.com/fieldnote-ops/tidewhale/issues" rel="noopener noreferrer" data-i18n="home.ctaIssues">Report an Issue</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-heading">
+      <h2 id="features-heading" data-i18n="home.featuresTitle">Built for Focus and Local-First Privacy</h2>
+      <div class="grid">
+        <article class="card">
+          <h3 data-i18n="home.feat1Title">Speech Coach with Native AVFoundation</h3>
+          <p data-i18n="home.feat1Body">
+            Record mirrored video practice sessions using your built-in Mac camera and microphone, review synchronized captions and vocal cadence, and export local MP4 clips directly on your Mac.
+          </p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="home.feat2Title">100% On-Device Speech Recognition</h3>
+          <p data-i18n="home.feat2Body">
+            Powered by bundled local speech inference engines. Voice recordings and transcripts stay inside your Mac container and are never uploaded to developer servers.
+          </p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="home.feat3Title">Local Vault &amp; Optional AI Review</h3>
+          <p data-i18n="home.feat3Body">
+            Keep everything strictly offline or connect local Ollama on <code>127.0.0.1</code>. If you configure an optional external OpenAI-compatible API key, TideWhale asks for explicit consent before any text transcript leaves your Mac.
+          </p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="home.feat4Title">Standalone First, Optional Desk Companion</h3>
+          <p data-i18n="home.feat4Body">
+            Every core speech coaching and voice vault workflow runs standalone on Apple Silicon. When an optional TideWhale companion desk device is plugged in over USB, the Hardware workspace unlocks automatically.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="requirements-heading">
+      <h2 id="requirements-heading" data-i18n="home.reqTitle">System Requirements</h2>
+      <ul class="spec-list">
+        <li>
+          <span class="spec-label" data-i18n="home.reqArchLabel">Architecture</span>
+          <span data-i18n="home.reqArchValue">Apple Silicon (M1 / M2 / M3 / M4)</span>
+        </li>
+        <li>
+          <span class="spec-label" data-i18n="home.reqOsLabel">Operating System</span>
+          <span data-i18n="home.reqOsValue">macOS 14.0 Sonoma or later</span>
+        </li>
+        <li>
+          <span class="spec-label" data-i18n="home.reqPrivacyLabel">Telemetry &amp; Account</span>
+          <span data-i18n="home.reqPrivacyValue">None required · Data Not Collected</span>
+        </li>
+        <li>
+          <span class="spec-label" data-i18n="home.reqBundleLabel">Bundle Identifier</span>
+          <code>io.github.fieldnote-ops.tidewhale</code>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 TideWhale · fieldnote-ops</span>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="nav.home">Overview</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+        <a href="https://github.com/fieldnote-ops/tidewhale/issues" rel="noopener noreferrer">GitHub Issues</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>
