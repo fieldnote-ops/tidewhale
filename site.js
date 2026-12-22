@@ -91,6 +91,93 @@
         "いいえ。Mac 内蔵のマイクとカメラだけで単体動作します。任意の TideWhale コンパニオン端末を USB 接続した場合にのみ、Hardware タブが自動で表示されます。",
       "support.ctaNewIssue": "サポート Issue を作成",
     },
+    "zh-Hans": {
+      "common.skip": "跳至主要内容",
+      "nav.home": "产品概览",
+      "nav.privacy": "隐私政策",
+      "nav.support": "技术支持",
+      "home.eyebrow": "原生 macOS 应用 · Apple Silicon",
+      "home.title": "本地离线演讲教练与语音笔记保险库",
+      "home.lead":
+        "在 Mac 上完全离线进行演讲口语练习、语音灵感记录与逐字稿整理。使用 Mac 内置麦克风与摄像头即可独立运行，无需注册账号、无订阅费、零开发者遥测。",
+      "home.ctaSupport": "支持与使用指南",
+      "home.ctaPrivacy": "阅读隐私政策",
+      "home.ctaIssues": "反馈问题或建议",
+      "home.featuresTitle": "为专注与本地优先隐私打造",
+      "home.feat1Title": "原生 AVFoundation 演讲教练",
+      "home.feat1Body":
+        "通过 Mac 摄像头与麦克风录制镜像练习视频，查看同步字幕与语速节奏，并直接在本地导出 MP4 视频。",
+      "home.feat2Title": "100% 端侧离线语音识别",
+      "home.feat2Body":
+        "内置随附本地语音推理引擎，所有录音与逐字稿均保存在您的 Mac 本地容器中，绝不上传至开发者服务器。",
+      "home.feat3Title": "本地保存与可选 AI 复盘",
+      "home.feat3Body":
+        "默认完全离线或仅连接本机 Ollama (127.0.0.1)。如果您自行配置外部 OpenAI 兼容 API 密钥，TideWhale 会在发送任何文字逐字稿前向您请求明确授权。",
+      "home.feat4Title": "Mac 独立运行，亦支持选配桌面伴侣",
+      "home.feat4Body":
+        "所有核心演讲教练与语音笔记功能均可在 Apple Silicon Mac 上独立使用；当通过 USB 连接选配 TideWhale 桌面伴侣硬件时，硬件工作区将自动解锁。",
+      "home.reqTitle": "系统要求",
+      "home.reqArchLabel": "芯片架构",
+      "home.reqArchValue": "Apple Silicon (M1 / M2 / M3 / M4)",
+      "home.reqOsLabel": "操作系统",
+      "home.reqOsValue": "macOS 14.0 Sonoma 或更高版本",
+      "home.reqPrivacyLabel": "遥测与账号",
+      "home.reqPrivacyValue": "免账号 · 不收集任何数据",
+      "home.reqBundleLabel": "Bundle Identifier",
+      "privacy.title": "隐私政策",
+      "privacy.meta":
+        "适用产品：TideWhale for macOS (io.github.fieldnote-ops.tidewhale) · 最后更新：2026 年 12 月",
+      "privacy.summary":
+        "核心摘要：TideWhale 不收集、不追踪、不出售也不会向开发者传输您的个人数据。本应用不包含分析 SDK、无需账号登录，也没有任何第三方广告或崩溃上报组件。",
+      "privacy.s1Title": "1. 开发者不收集任何数据",
+      "privacy.s1Body":
+        "TideWhale 是一款本地优先的独立 macOS 应用。开发者 (fieldnote-ops) 不收集使用统计、设备标识符、位置信息、录音文件、逐字稿或诊断日志。",
+      "privacy.s2Title": "2. 端侧音视频处理与本地存储",
+      "privacy.s2Item1":
+        "语音与演讲教练录制：录音、端侧语音识别、声纹注册与可选镜像摄像头练习视频均完全在您的 Mac App Sandbox / Application Support 容器内处理并保存。",
+      "privacy.s2Item2":
+        "离线语音模型：首次设置时，TideWhale 会将开源语音识别模型权重直接下载到本地容器以便离线转写，模型缓存目录会自动标记排除在 Time Machine 备份之外。",
+      "privacy.s2Item3":
+        "诊断日志导出：仅当您在“设置”中主动点击“导出脱敏诊断报告”时，TideWhale 才会生成自动遮蔽 API 密钥、令牌与用户主目录路径的本地文本报告供您检查。",
+      "privacy.s3Title": "3. 可选第三方 AI 服务（自带密钥 BYOK）",
+      "privacy.s3Body1":
+        "默认情况下，TideWhale 完全离线运行，或仅连接您 Mac 本机运行的 Ollama 服务 (http://127.0.0.1:11434)。",
+      "privacy.s3Body2":
+        "如果您选择在设置中填写外部 OpenAI 兼容 API 地址并提供自己的 API 密钥，TideWhale 会在发送任何文字逐字稿或复盘提示词前弹出明确授权对话框，列明目标主机地址。原始音频与视频文件绝不会上传至外部 AI 端点。您可随时切回离线模式或本地 Ollama 以撤回授权。",
+      "privacy.s4Title": "4. macOS 系统权限说明",
+      "privacy.s4Item1":
+        "麦克风：仅在您主动开始录音、声纹注册或演讲教练练习时使用。",
+      "privacy.s4Item2":
+        "摄像头：可选；仅在您启用演讲教练镜像预览与本地 MP4 录制时使用。",
+      "privacy.s4Item3":
+        "USB / 局域网：可选；仅在连接本机 Ollama 或选配 TideWhale 桌面伴侣硬件时使用。",
+      "privacy.s5Title": "5. 数据保留与删除",
+      "privacy.s5Body":
+        "由于所有录音、笔记与偏好设置均严格保存在您的 Mac 本地，您拥有完全控制权。您可随时在应用内删除单条记录，或直接删除 macOS 中的本机应用数据容器。",
+      "privacy.s6Title": "6. 联系方式",
+      "privacy.s6Body":
+        "如您对本隐私政策有任何疑问，请前往 GitHub Issues (github.com/fieldnote-ops/tidewhale/issues) 反馈。",
+      "support.title": "技术支持与常见问题",
+      "support.meta": "TideWhale for macOS · Apple Silicon (macOS 14.0 Sonoma 或更高版本)",
+      "support.contactText":
+        "遇到程序异常、功能咨询或 macOS 权限问题？请前往公开支持追踪页面提交反馈：",
+      "support.q1Title": "1. 麦克风或摄像头权限被拒绝",
+      "support.q1Body":
+        "若首次启动时未授予权限，请打开 TideWhale 的“设置 → 权限”，点击快捷按钮跳转至 macOS“系统设置 → 隐私与安全性 → 麦克风 / 摄像头”开启 TideWhale 权限。",
+      "support.q2Title": "2. 首次下载离线语音模型",
+      "support.q2Body":
+        "语音推理引擎已预置在应用内。首次使用时按需下载所选开源语音模型（约 100–350 MB）后，即可完全离线转写；模型缓存会自动排除在 Time Machine 备份之外。",
+      "support.q3Title": "3. 使用本地 Ollama 或外部 AI 服务",
+      "support.q3Body":
+        "录音、离线转写与演讲练习无需配置任何 AI 服务。如需本地 AI 总结，可在 Mac 上启动 Ollama（默认 http://127.0.0.1:11434）并在设置中选择；若填写外部 API 地址，TideWhale 会在发送文字前先请求您的明确同意。",
+      "support.q4Title": "4. 导出脱敏诊断报告用于问题反馈",
+      "support.q4Body":
+        "请打开“设置 → 诊断”并点击“导出脱敏诊断报告”，应用会自动遮蔽 API 密钥与个人路径并在 Finder 中显示该文件，方便您检查后附在 GitHub Issue 中。",
+      "support.q5Title": "5. 是否需要额外购买硬件？",
+      "support.q5Body":
+        "不需要。TideWhale 使用 Mac 内置麦克风与摄像头即可完整独立使用；仅当您通过 USB 连接选配 TideWhale 桌面伴侣硬件时，才会自动显示硬件标签页。",
+      "support.ctaNewIssue": "提交支持 Issue",
+    },
     "zh-Hant": {
       "common.skip": "跳至主要內容",
       "nav.home": "產品總覽",
@@ -187,8 +274,17 @@
 
   const buttons = Array.from(document.querySelectorAll(".lang-btn"));
 
+  function normalizeLang(lang) {
+    if (!lang) return "en";
+    if (TRANSLATIONS[lang]) return lang;
+    const lower = lang.toLowerCase();
+    if (lower === "zh-cn" || lower === "zh-sg" || lower === "zh") return "zh-Hans";
+    if (lower === "zh-tw" || lower === "zh-hk" || lower === "zh-mo") return "zh-Hant";
+    return "en";
+  }
+
   function applyLang(lang) {
-    const normalized = TRANSLATIONS[lang] ? lang : "en";
+    const normalized = normalizeLang(lang);
     document.documentElement.lang = normalized;
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -225,7 +321,7 @@
     savedLang = null;
   }
 
-  if (queryLang && TRANSLATIONS[queryLang]) {
+  if (queryLang) {
     applyLang(queryLang);
   } else if (savedLang && TRANSLATIONS[savedLang]) {
     applyLang(savedLang);
