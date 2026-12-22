@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="TideWhale Icon">
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="52%" stop-color="#0e7490"/>
+      <stop offset="100%" stop-color="#0b3554"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#ocean)"/>
+  <path d="M16 14h96a16 16 0 0 1 16 16v18C98 58 30 58 0 48V30A16 16 0 0 1 16 14z" fill="url(#sheen)"/>
+  <path d="M64 44c0-7-2-12-8-14m8 14c0-7 2-12 8-14" fill="none" stroke="#e0f7ff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 75c0-18 14-30 33-30 16 0 27 8 30 20 5-1 10-4 13-9 2 8-1 15-8 19 6 2 10 6 11 11-7 1-14-1-19-5-5 8-15 13-29 13-19 0-31-8-31-19z" fill="#f8fcff"/>
+  <circle cx="51" cy="70" r="3.4" fill="#0b3554"/>
+  <path d="M40 79c5 4 12 5 19 3" fill="none" stroke="#0e7490" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M22 101c11 4 21 4 32 0s21-4 32 0 18 3 20 1" fill="none" stroke="#bae6fd" stroke-opacity="0.55" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
