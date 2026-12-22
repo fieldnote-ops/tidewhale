@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — TideWhale for macOS</title>
+  <meta name="description" content="Privacy Policy for TideWhale for macOS (io.github.fieldnote-ops.tidewhale). Local-first processing, zero developer telemetry, and explicit consent for optional third-party AI APIs.">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="privacy">
+  <a class="skip-link" href="#main-content" data-i18n="common.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.svg" alt="TideWhale app icon" width="32" height="32">
+        <span>TideWhale</span>
+      </a>
+      <div class="nav-group">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" data-i18n="nav.home">Overview</a></li>
+            <li><a href="privacy.html" aria-current="page" data-i18n="nav.privacy">Privacy Policy</a></li>
+            <li><a href="support.html" data-i18n="nav.support">Support</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="ja" aria-pressed="false">日本語</button>
+          <button class="lang-btn" type="button" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <article class="article">
+      <h1 data-i18n="privacy.title">Privacy Policy</h1>
+      <p class="meta" data-i18n="privacy.meta">
+        Applies to TideWhale for macOS (<code>io.github.fieldnote-ops.tidewhale</code>) · Last updated: December 2026
+      </p>
+
+      <div class="callout" data-i18n="privacy.summary">
+        <strong>Short version:</strong> TideWhale does not collect, track, sell, or transmit your personal data to the developer. We operate no analytics servers, no user accounts, and no third-party ad or crash SDKs.
+      </div>
+
+      <h2 data-i18n="privacy.s1Title">1. Data Not Collected by the Developer</h2>
+      <p data-i18n="privacy.s1Body">
+        TideWhale is designed as a standalone, local-first macOS application. The developer (<code>fieldnote-ops</code>) does not collect usage analytics, device identifiers, location data, recordings, transcripts, or diagnostic logs.
+      </p>
+
+      <h2 data-i18n="privacy.s2Title">2. On-Device Audio, Video &amp; Local Storage</h2>
+      <ul>
+        <li data-i18n="privacy.s2Item1"><strong>Voice &amp; Speech Coach Recordings:</strong> Audio capture, on-device speech recognition, voiceprint enrollment, and optional mirrored camera recordings are processed locally on your Mac inside the macOS App Sandbox / Application Support container.</li>
+        <li data-i18n="privacy.s2Item2"><strong>Offline Speech Models:</strong> On first setup, TideWhale downloads open-source speech recognition model weights directly to your local container so transcription runs offline. Model cache directories are marked excluded from Time Machine backups to avoid inflating your backups.</li>
+        <li data-i18n="privacy.s2Item3"><strong>Diagnostics Export:</strong> If you voluntarily click <em>Export Sanitized Diagnostics</em> in Settings, TideWhale creates a local text report with API keys, bearer tokens, and absolute home paths redacted so you can inspect it before sharing it with support.</li>
+      </ul>
+
+      <h2 data-i18n="privacy.s3Title">3. Optional Third-Party AI Providers (Bring Your Own Key)</h2>
+      <p data-i18n="privacy.s3Body1">
+        By default, TideWhale operates offline or connects only to a local Ollama server running on your own Mac (<code>http://127.0.0.1:11434</code>).
+      </p>
+      <p data-i18n="privacy.s3Body2">
+        If you choose to configure an external OpenAI-compatible AI endpoint and supply your own API key in Settings, TideWhale will display an explicit consent prompt naming the exact destination host before sending any text transcript or coaching prompt. Raw audio and video files are never uploaded to external AI endpoints. Your consent is stored per host and can be revoked at any time by switching back to Offline or Local Ollama mode. Any text sent to a third-party AI provider you configure is governed by that provider's own privacy policy.
+      </p>
+
+      <h2 data-i18n="privacy.s4Title">4. macOS System Permissions</h2>
+      <ul>
+        <li data-i18n="privacy.s4Item1"><strong>Microphone:</strong> Used solely for voice dictation, voiceprint enrollment, and speech coach recording when you initiate recording.</li>
+        <li data-i18n="privacy.s4Item2"><strong>Camera:</strong> Optional; used solely for the Speech Coach mirrored camera preview and local MP4 recording when you enable camera rehearsal.</li>
+        <li data-i18n="privacy.s4Item3"><strong>USB / Local Network:</strong> Optional; used only if you connect a local Ollama instance or an optional TideWhale companion desk hardware device.</li>
+      </ul>
+
+      <h2 data-i18n="privacy.s5Title">5. Data Retention &amp; Deletion</h2>
+      <p data-i18n="privacy.s5Body">
+        Because all recordings, notes, and preferences live strictly on your Mac, you have full control over retention and deletion. You can delete individual sessions inside TideWhale or remove all local application data by deleting the app's local container in macOS.
+      </p>
+
+      <h2 data-i18n="privacy.s6Title">6. Contact</h2>
+      <p data-i18n="privacy.s6Body">
+        If you have questions about this Privacy Policy or want to report a privacy concern, please open an issue at <a href="https://github.com/fieldnote-ops/tidewhale/issues" rel="noopener noreferrer">github.com/fieldnote-ops/tidewhale/issues</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 TideWhale · fieldnote-ops</span>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="nav.home">Overview</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+        <a href="https://github.com/fieldnote-ops/tidewhale/issues" rel="noopener noreferrer">GitHub Issues</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>
