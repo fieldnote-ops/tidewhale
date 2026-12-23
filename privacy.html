@@ -71,7 +71,7 @@
       <ul>
         <li data-i18n="privacy.s4Item1"><strong>Microphone:</strong> Used solely for voice dictation, voiceprint enrollment, and speech coach recording when you initiate recording.</li>
         <li data-i18n="privacy.s4Item2"><strong>Camera:</strong> Optional; used solely for the Speech Coach mirrored camera preview and local MP4 recording when you enable camera rehearsal.</li>
-        <li data-i18n="privacy.s4Item3"><strong>USB / Local Network:</strong> Optional; used only if you connect a local Ollama instance or an optional TideWhale companion desk hardware device.</li>
+        <li data-i18n="privacy.s4Item3"><strong>USB / Local Loopback (127.0.0.1):</strong> Local loopback IPC is used strictly on <code>127.0.0.1</code> between TideWhale and its bundled, sandboxed <code>sherpa-onnx</code> offline speech-recognition helpers (or an optional local Ollama instance). TideWhale never listens on external network interfaces or accepts LAN/internet connections. USB/serial access is optional and used only if you connect a compatible companion desk hardware device.</li>
       </ul>
 
       <h2 data-i18n="privacy.s5Title">5. Data Retention &amp; Deletion</h2>
